@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donation Connect</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <header>
+    <h1>🩸 Blood Donation Connect</h1>
+    <p>Connecting Donors with Those in Need</p>
+  </header>
+
+  <nav>
+    <a href="#register">Register</a>
+    <a href="#search">Search Donor</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <!-- Register Section -->
+  <section id="register">
+    <h2>Register as Donor</h2>
+    <form id="donorForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      
+      <select id="city" required onchange="toggleOtherCityInput(this, 'otherCity')">
+        <option value="">Select City</option>
+        <option>Mumbai</option>
+        <option>Thane</option>
+        <option>Navi Mumbai</option>
+        <option>Delhi</option>
+        <option>Bangalore</option>
+        <option>Chennai</option>
+        <option>Kolkata</option>
+        <option>Hyderabad</option>
+        <option>Pune</option>
+        <option>Ahmedabad</option>
+        <option>Jaipur</option>
+        <option>Surat</option>
+        <option>Lucknow</option>
+        <option>Kanpur</option>
+        <option>Nagpur</option>
+        <option>Indore</option>
+        <option>Bhopal</option>
+        <option>Patna</option>
+        <option>Vadodara</option>
+        <option>Ghaziabad</option>
+        <option>Ludhiana</option>
+        <option>Agra</option>
+        <option>Nashik</option>
+        <option>Ranchi</option>
+        <option>Allahabad</option>
+        <option>Coimbatore</option>
+        <option>Kochi</option>
+        <option>Visakhapatnam</option>
+        <option value="others">Others</option>
+      </select>
+      <input type="text" id="otherCity" placeholder="Please specify your city" style="display: none;">
+      
+      <select id="bloodGroup" required>
+        <option value="">Select Blood Group</option>
+        <option>A+</option><option>A-</option>
+        <option>B+</option><option>B-</option>
+        <option>O+</option><option>O-</option>
+        <option>AB+</option><option>AB-</option>
+      </select>
+      <input type="text" id="contact" placeholder="Contact Number" required>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <!-- Search Section -->
+  <section id="search">
+    <h2>Search Donor</h2>
+    <form id="searchForm">
+      <select id="searchBloodGroup" required>
+        <option value="">Select Blood Group</option>
+        <option>A+</option><option>A-</option>
+        <option>B+</option><option>B-</option>
+        <option>O+</option><option>O-</option>
+        <option>AB+</option><option>AB-</option>
+      </select>
+      
+      <select id="searchCity" required onchange="toggleOtherCityInput(this, 'otherSearchCity')">
+        <option value="">Select City</option>
+        <option>Mumbai</option>
+        <option>Thane</option>
+        <option>Navi Mumbai</option>
+        <option>Delhi</option>
+        <option>Bangalore</option>
+        <option>Chennai</option>
+        <option>Kolkata</option>
+        <option>Hyderabad</option>
+        <option>Pune</option>
+        <option>Ahmedabad</option>
+        <option>Jaipur</option>
+        <option>Surat</option>
+        <option>Lucknow</option>
+        <option>Kanpur</option>
+        <option>Nagpur</option>
+        <option>Indore</option>
+        <option>Bhopal</option>
+        <option>Patna</option>
+        <option>Vadodara</option>
+        <option>Ghaziabad</option>
+        <option>Ludhiana</option>
+        <option>Agra</option>
+        <option>Nashik</option>
+        <option>Ranchi</option>
+        <option>Allahabad</option>
+        <option>Coimbatore</option>
+        <option>Kochi</option>
+        <option>Visakhapatnam</option>
+        <option value="others">Others</option>
+      </select>
+      <input type="text" id="otherSearchCity" placeholder="Please specify city to search" style="display: none;">
+      
+      <button type="submit">Search</button>
+    </form>
+    <button id="clearAll" style="margin-top: 10px; background-color: #ff4444;">Clear All Donors</button>
+    <div id="results"></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Blood Donation Connect is a prototype platform that bridges the gap 
+      between donors and patients in need.  
+      <br><br>
+      ✅ Register as a donor easily.  
+      ✅ Search for local donors instantly.  
+      ✅ Save lives with just one click.  
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Blood Donation Connect | MCA Prototype</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
